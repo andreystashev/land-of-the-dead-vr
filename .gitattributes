@@ -1,0 +1,5 @@
+# Preserve pinned upstream formatting and line endings.
+vendor/minhook/** -text -whitespace
+vendor/openxr/** -text -whitespace
+shaders/ffx_*.h -text -whitespace
+licenses/llvm-mingw/** -text -whitespace

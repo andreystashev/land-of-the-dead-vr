@@ -1,0 +1,4 @@
+LIBRARY LOTDVRProbe
+EXPORTS
+    FFVR_Start=FFVR_Start@4
+    FFVR_Stop=FFVR_Stop@4

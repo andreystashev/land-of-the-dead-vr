@@ -1,0 +1,16 @@
+/build*/
+/reports/
+/test-install*/
+/ffvr.ini
+/lotdvr.ini
+/settings-check.txt
+__pycache__/
+*.pyc
+*.log
+*.jsonl
+*.bmp
+*.exe
+*.o
+*.obj
+*.dll
+!/vendor/openxr_loader.dll
