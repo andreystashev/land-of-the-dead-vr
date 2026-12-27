@@ -10,7 +10,7 @@ between the eyes. Developer checks with synthetic poses covered aim alignment,
 reloads, melee and one level interaction. Physical comfort, headset
 performance and full campaign compatibility still need testing.
 
-If you'd like to help further development, you can **[support my VR projects on Boosty](https://boosty.to/andreystashev)**.
+Support development on Boosty with a **[one-time donation](https://boosty.to/andreystashev/donate)** (no subscription required) or a [monthly subscription](https://boosty.to/andreystashev).
 
 ## Build and run
 
